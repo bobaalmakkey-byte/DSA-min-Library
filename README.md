@@ -29,7 +29,7 @@ A C++17 header-only Data Structures and Algorithms library implemented from scra
 
 1. Clone or download the repository (`DSA-min-Library`).
 2. Open your C++17 project in **Visual Studio** and ensure the C++ language standard is set to **C++17** or later (**Project Properties -> C/C++ -> Language -> C++ Language Standard**).
-3. Include the desired `.hpp` header files directly in your source files or test harness (`main.cpp`).
+3. Include the desired `.hpp` header files directly in your source files or test harness (`DsaMinLib.cpp`).
 
 ## Testing & Verification
 
@@ -37,5 +37,5 @@ Each data structure is validated with dedicated test functions and `assert`-base
 
 ## Roadmap & Notes
 
-- All structures are verified and pushed to the repository (`main` branch).
+- All structures are verified and pushed to the repository (`master` branch).
 - Future polish may include organizing headers into dedicated subdirectories, adding even more edge-case benchmarks, and expanding documentation examples.
